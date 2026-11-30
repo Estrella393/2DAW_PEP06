@@ -1,39 +1,39 @@
 
 class Animal:
     def __init__(self, nombre, especie, edad):
-        self._nombre = nombre
+        self.__nombre = nombre
         self.__especie=especie;
-        self._edad = edad
+        self.__edad = edad
 
     @property
     def nombre(self):
-        return self._nombre
+        return self.__nombre
     @property
     def especie(self):
-        return self._especie
+        return self.__especie
     @property
     def edad(self):
-        return self._edad
+        return self.__edad
 
     @nombre.setter
     def nombre(self, nuevo_nombre):
-        self._nombre = nuevo_nombre 
-    @edad.setter
+        self.__nombre = nuevo_nombre 
+    @especie.setter
     def especie(self, nueva_especie):
-        self._edad = nueva_especie
+        self.__edad = nueva_especie
     @edad.setter
     def edad(self, nueva_edad):
-        self._edad = nueva_edad    
+        self.__edad = nueva_edad    
 
     def saluda(self):
-        print(f"Soy un {self.__especie} llamado {self._nombre} y tengo {self._edad} años.")
+        print(f"Soy un {self.__especie} llamado {self.__nombre} y tengo {self.__edad} años.")
 
     def cumplir_anios(self):
-        self.__edad=+1
+        self.__edad+=1#NO =+
 
 def main():
-    a1=Animal('perro','mamífero', 10)
-    a2=Animal('gato','mamífero', 5)
+    a1=Animal('Luna','perro', 10)
+    a2=Animal('Thor','gato', 5)
 
     a1.saluda()
     a2.saluda()
@@ -41,7 +41,7 @@ def main():
     a1.cumplir_anios()
     a2.cumplir_anios()
 
-    a1.nombre='caballo'
+    a1.nombre='Nube'
 
     a1.saluda()
 
