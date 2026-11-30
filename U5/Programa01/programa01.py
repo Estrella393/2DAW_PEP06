@@ -26,25 +26,24 @@ class Animal:
         self._edad = nueva_edad    
 
     def saluda(self):
-        print(f"Soy un {self.__especie}llamado {self._nombre} y tengo {self._edad} años.")
+        print(f"Soy un {self.__especie} llamado {self._nombre} y tengo {self._edad} años.")
 
     def cumplir_anios(self):
         self.__edad=+1
 
-    def main():
-        a1=Animal('perro','mamífero', 10)
-        a2=Animal('gato','mamífero', 5)
+def main():
+    a1=Animal('perro','mamífero', 10)
+    a2=Animal('gato','mamífero', 5)
 
-        a1.saluda()
-        a2.saluda()
+    a1.saluda()
+    a2.saluda()
 
-        a1.cumplir_anios()
-        a2.cumplir_anios()
+    a1.cumplir_anios()
+    a2.cumplir_anios()
 
-        a1.nombre='caballo'
+    a1.nombre='caballo'
 
-        a1.saluda()
+    a1.saluda()
 
 
-
-    #main()
+main()
