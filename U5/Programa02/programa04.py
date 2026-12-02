@@ -99,3 +99,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def crear_animales():
+    a1 = AnimalTerrestre("Kuma", 5, 120)
+    a2 = AnimalTerrestre("Kuma", 5, 120)
+    m1 = Mamifero("Kuma", 5, 120, 240)
+    av1 = Ave("ave", 2, 1.5, False)
+
+    return [a1, a2, m1, av1]    
